@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>
+Don't Let It Go
+</title>
+
+
+<link rel="stylesheet"
+      href="css/style.css">
+
+
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     MAIN MENU
+========================= -->
+
+
+<div id="menu"
+     class="screen">
+
+
+    <h1>
+        DON'T LET IT GO
+    </h1>
+
+
+    <p>
+        Keep the ball inside the zone
+    </p>
+
+
+    <div id="levels">
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- =========================
+     GAME
+========================= -->
+
+
+<div id="gameScreen"
+     class="screen hidden">
+
+
+    <canvas id="gameCanvas">
+
+    </canvas>
+
+
+
+    <div id="hud">
+
+
+        <div id="levelTitle">
+            Level 1
+        </div>
+
+
+        <div id="timer">
+            0
+        </div>
+
+
+        <div id="score">
+            Score: 0
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- =========================
+     COMPLETE
+========================= -->
+
+
+<div id="complete"
+     class="screen hidden">
+
+
+    <div class="panel">
+
+
+        <h1>
+            COMPLETE
+        </h1>
+
+
+        <div id="stars">
+
+            ⭐⭐⭐
+
+        </div>
+
+
+        <div id="finalScore">
+
+        </div>
+
+
+
+        <button id="nextButton">
+
+            Next Level
+
+        </button>
+
+
+
+        <button id="retryButton">
+
+            Retry
+
+        </button>
+
+
+        <button id="menuButton">
+
+            Levels
+
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- =========================
+     JS FILES
+========================= -->
+
+
+<script src="js/data/levels.js"></script>
+
+
+<script src="js/SaveManager.js"></script>
+<script src="js/LevelManager.js"></script>
+
+<script src="js/UI.js"></script>
+
+
+<script src="js/Input.js"></script>
+
+
+<script src="js/Physics.js"></script>
+
+
+<script src="js/Renderer.js"></script>
+
+
+<script src="js/mechanics/BasicWind.js"></script>
+
+<script src="js/mechanics/Storm.js"></script>
+
+<script src="js/mechanics/Gravity.js"></script>
+
+<script src="js/mechanics/MovingZone.js"></script>
+
+<script src="js/mechanics/Obstacles.js"></script>
+
+<script src="js/mechanics/Chaos.js"></script>
+
+
+<script src="js/Game.js"></script>
+
+
+<script src="js/main.js"></script>
+
+
+
+</body>
+
+</html>
