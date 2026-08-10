@@ -5,7 +5,7 @@ const LEVELS = [
 
         name: "Breeze",
 
-        type: "wind",
+        type: "basic",
 
         duration: 15,
 
@@ -31,7 +31,7 @@ const LEVELS = [
 
         windPower: 80,
 
-        windChangeTime: 2
+        windSpeed: 1.2
     },
 
 
@@ -41,7 +41,7 @@ const LEVELS = [
 
         name: "Tiny Room",
 
-        type: "smallArena",
+        type: "basic",
 
         duration: 25,
 
@@ -111,15 +111,13 @@ const LEVELS = [
 
         name: "Blackout",
 
-        type: "blackout",
+        type: "storm",
 
         duration: 45,
 
         arenaRadius: 150,
 
-        windPower: 130,
-
-        hideWind:true
+        stormPower: 130
     },
 
 
@@ -147,13 +145,13 @@ const LEVELS = [
 
         name: "Twin Balls",
 
-        type: "dualBall",
+        type: "storm",
 
         duration: 60,
 
         arenaRadius: 160,
 
-        windPower:120
+        stormPower:120
     },
 
 

@@ -1,12 +1,12 @@
 class Obstacles {
 
 
-    constructor(){
-    
-    this.items=[];
-    
-    
-    for(let i=0;i<5;i++){
+    constructor(count = 5) {
+
+        this.items = [];
+
+
+        for (let i = 0; i < count; i++) {
     
     
     this.items.push({

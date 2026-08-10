@@ -4,14 +4,10 @@ document.getElementById(
 );
 
 
-
 Game.init(canvas);
 
 
+UI.init();
 
-/*
- تست سریع
- مرحله 1
-*/
 
 Game.start(1);

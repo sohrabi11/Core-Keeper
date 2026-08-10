@@ -405,6 +405,24 @@ canvas {
 
 
 
+#endMessage {
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:#ffd76a;
+
+    margin:10px 0 15px;
+
+    display:none;
+
+    white-space:pre;
+
+}
+
+
+
 
 
 button {

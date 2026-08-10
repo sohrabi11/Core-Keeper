@@ -1,52 +1,33 @@
 class Chaos {
 
+    constructor(arena, config = {}) {
 
-    constructor(arena){
-    
-    
-    this.storm =
-    new Storm();
-    
-    
-    this.gravity =
-    new Gravity(
-    arena.x,
-    arena.y
-    );
-    
-    
-    this.zone =
-    new MovingZone(
-    arena
-    );
-    
-    
+        this.arena = arena;
+
+        this.storm = new Storm(config.stormPower || 150);
+
+        this.gravity = new Gravity(arena, config.gravityPower || 100);
+
+        this.zone = new MovingZone(arena, config.zoneSpeed || 60);
+
     }
-    
-    
-    
-    update(dt,ball){
-    
-    
-    this.storm.apply(
-    ball,
-    dt
-    );
-    
-    
-    this.gravity.apply(
-    ball,
-    dt
-    );
-    
-    
-    this.zone.update(
-    dt
-    );
-    
-    
+
+
+
+    update(dt) {
+
+        this.zone.update(dt);
+
     }
-    
-    
-    
+
+
+
+    apply(ball, dt) {
+
+        this.storm.apply(ball, dt);
+
+        this.gravity.apply(ball, dt);
+
     }
+
+}

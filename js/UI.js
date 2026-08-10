@@ -29,6 +29,21 @@ const UI = {
         document.getElementById("finalScore"),
 
 
+    endMessage:
+        document.getElementById("endMessage"),
+
+
+    nextButton:
+        document.getElementById("nextButton"),
+
+
+    timerEl:
+        document.getElementById("timer"),
+
+
+    scoreEl:
+        document.getElementById("score"),
+
 
     init(){
 
@@ -298,6 +313,40 @@ const UI = {
 
 
 
+        let isLast =
+            Game.currentLevel &&
+            Game.currentLevel.id >=
+            LEVELS.length;
+
+
+
+        if(this.nextButton){
+
+            this.nextButton.style.display =
+                isLast ? "none" : "";
+
+        }
+
+
+
+        if(this.endMessage){
+
+            this.endMessage.style.display =
+                isLast ? "" : "none";
+
+
+            this.endMessage.innerText =
+                isLast
+                ?
+                "🏆 Congratulations!" +
+                " You beat every level!"
+                :
+                "";
+
+        }
+
+
+
         this.complete
             .classList.remove(
                 "hidden"
@@ -330,6 +379,36 @@ const UI = {
 
         this.levelTitle.innerText =
             name;
+
+
+    },
+
+
+
+    setTimer(seconds){
+
+
+        if(this.timerEl){
+
+            this.timerEl.innerText =
+                seconds;
+
+        }
+
+
+    },
+
+
+
+    setScore(score){
+
+
+        if(this.scoreEl){
+
+            this.scoreEl.innerHTML =
+                "Score: " + score;
+
+        }
 
 
     },

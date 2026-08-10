@@ -1,12 +1,14 @@
 class BasicWind {
 
 
-    constructor(power=80){
-    
-    this.power=power;
-    
-    this.change();
-    
+constructor(power = 80, changeTime = 3) {
+
+        this.power = power;
+
+        this.changeTime = changeTime;
+
+        this.change();
+
     }
     
     
@@ -31,22 +33,19 @@ class BasicWind {
     
     
     
-    update(dt){
-    
-    
-    this.timer =
-    (this.timer||0)+dt;
-    
-    
-    if(this.timer>3){
-    
-    this.timer=0;
-    
-    this.change();
-    
-    }
-    
-    
+update(dt) {
+
+        this.timer = (this.timer || 0) + dt;
+
+
+        if (this.timer > this.changeTime) {
+
+            this.timer = 0;
+
+            this.change();
+
+        }
+
     }
     
     
