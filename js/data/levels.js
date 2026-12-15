@@ -14,6 +14,7 @@ const LEVELS = [
         windPower: 50,
 
         windChangeTime: 4
+        ,hint: "Learn to ride the breeze"
     },
 
 
@@ -32,6 +33,7 @@ const LEVELS = [
         windPower: 80,
 
         windChangeTime: 2
+        ,hint: "The wind keeps turning"
     },
 
 
@@ -50,6 +52,7 @@ const LEVELS = [
         windPower: 60,
 
         windChangeTime: 3
+        ,hint: "A smaller target, tighter control"
     },
 
 
@@ -68,6 +71,7 @@ const LEVELS = [
         windPower: 70,
 
         zoneSpeed: 70
+        ,hint: "Keep up with the drifting arena"
     },
 
 
@@ -86,6 +90,7 @@ const LEVELS = [
         stormPower: 120,
 
         windCount: 4
+        ,hint: "Survive shifting storm gusts"
     },
 
 
@@ -102,6 +107,7 @@ const LEVELS = [
         arenaRadius: 160,
 
         gravityPower: 150
+        ,hint: "A strange pull bends your path"
     },
 
 
@@ -120,6 +126,7 @@ const LEVELS = [
         windPower: 130,
 
         hideWind:true
+        ,hint: "Trust your instincts in the dark"
     },
 
 
@@ -138,6 +145,7 @@ const LEVELS = [
         obstacleCount: 6,
 
         windPower:100
+        ,hint: "Dodge the glowing hazards"
     },
 
 
@@ -154,6 +162,7 @@ const LEVELS = [
         arenaRadius: 160,
 
         windPower:120
+        ,hint: "Protect both spheres"
     },
 
 
@@ -176,6 +185,7 @@ const LEVELS = [
         obstacleCount:8,
 
         stormPower:150
+        ,hint: "Everything is happening at once"
     }
 
 ];

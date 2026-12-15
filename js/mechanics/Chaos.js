@@ -5,13 +5,13 @@ class Chaos {
     
     
     this.storm =
-    new Storm();
+    new Storm(4,150);
     
     
     this.gravity =
     new Gravity(
     arena.x,
-    arena.y
+    arena.y,100
     );
     
     
@@ -22,6 +22,8 @@ class Chaos {
     
     
     }
+
+    draw(ctx){this.storm.draw(ctx);this.gravity.draw(ctx);this.zone.draw(ctx);}
     
     
     

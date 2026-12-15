@@ -1,21 +1,21 @@
 class Obstacles {
 
 
-    constructor(){
+    constructor(count=6,arena=Game.arena){
     
     this.items=[];
     
     
-    for(let i=0;i<5;i++){
+    for(let i=0;i<count;i++){
     
     
     this.items.push({
     
     x:
-    Math.random()*innerWidth,
+    arena.x+(Math.random()-.5)*arena.radius*1.35,
     
     y:
-    Math.random()*innerHeight,
+    arena.y+(Math.random()-.5)*arena.radius*1.35,
     
     r:20
     
@@ -32,8 +32,7 @@ class Obstacles {
     draw(ctx){
     
     
-    ctx.fillStyle=
-    "gray";
+    ctx.fillStyle="#ffb27b";
     
     
     for(let o of this.items){
@@ -42,6 +41,7 @@ class Obstacles {
     ctx.beginPath();
     
     
+    ctx.shadowColor="#ff8e69";ctx.shadowBlur=15;
     ctx.arc(
     o.x,
     o.y,
@@ -55,6 +55,7 @@ class Obstacles {
     
     
     }
+    ctx.shadowBlur=0;
     
     
     }
